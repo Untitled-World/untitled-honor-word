@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-honor-word",
+  "kind": "honor_word",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-honor-word/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-honor-word/",
+  "status": "ready"
+}
