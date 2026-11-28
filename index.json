@@ -3,7 +3,7 @@
   "name": "untitled-honor-word",
   "kind": "honor_word",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T05:45:42.804771+00:00",
+  "updatedAt": "2026-11-28T07:55:11.856263+00:00",
   "bundleCount": 208,
   "fileCount": 208,
   "totalBytes": 1182195,
@@ -1672,5 +1672,1256 @@
       "width": 380,
       "height": 80
     }
-  ]
+  ],
+  "bundles": [
+    {
+      "bundleName": "honor_word/honor_word_01_01_01",
+      "path": "bundles/honor_word/honor_word_01_01_01",
+      "sha256": "8d07458c745e78c3b31c67e3500aa3f425f8da4eee6aea77990e1a81f0281db7",
+      "size": 3759
+    },
+    {
+      "bundleName": "honor_word/honor_word_01_01_02",
+      "path": "bundles/honor_word/honor_word_01_01_02",
+      "sha256": "5a8d7178601799abe589859ba8c172bc0da0043eaff0bad1bc9cc5a4ded7dc4e",
+      "size": 4034
+    },
+    {
+      "bundleName": "honor_word/honor_word_01_01_03",
+      "path": "bundles/honor_word/honor_word_01_01_03",
+      "sha256": "7722a72dac9dc0c353eac61669e4f3ae5d54c6c89e888371d0f6cff17bf93e61",
+      "size": 4298
+    },
+    {
+      "bundleName": "honor_word/honor_word_01_01_04",
+      "path": "bundles/honor_word/honor_word_01_01_04",
+      "sha256": "94effa4f4d5cc5ad54ce515bb4297bc1ba7740e8cc0eaa5d44a0315ab6e5eab4",
+      "size": 4397
+    },
+    {
+      "bundleName": "honor_word/honor_word_01_02_01",
+      "path": "bundles/honor_word/honor_word_01_02_01",
+      "sha256": "bc7c3dc545aa75227de6f7ffb9139df19c64447aa4f3598198b93723ce3b17cc",
+      "size": 3589
+    },
+    {
+      "bundleName": "honor_word/honor_word_01_02_02",
+      "path": "bundles/honor_word/honor_word_01_02_02",
+      "sha256": "6ea187e849a1516a4b23a5dd0631c891ad1f7b42d016dbb0e3f76729a00534df",
+      "size": 3755
+    },
+    {
+      "bundleName": "honor_word/honor_word_01_02_03",
+      "path": "bundles/honor_word/honor_word_01_02_03",
+      "sha256": "bc7568df87aa644efaeaae9e6eb4628951148f3081f326de046ef7bbba6dc6fe",
+      "size": 3973
+    },
+    {
+      "bundleName": "honor_word/honor_word_01_02_04",
+      "path": "bundles/honor_word/honor_word_01_02_04",
+      "sha256": "fceec17f8d4df1b2ab3f2d2b4e8bf91c94b3e56012325f13f72023f2ed0a5451",
+      "size": 4014
+    },
+    {
+      "bundleName": "honor_word/honor_word_02_01_01",
+      "path": "bundles/honor_word/honor_word_02_01_01",
+      "sha256": "a8106ffe2299b4e8f687a084d2c899a68e51de7d9ec6cdd5931e7f8040e8b7af",
+      "size": 4003
+    },
+    {
+      "bundleName": "honor_word/honor_word_02_01_02",
+      "path": "bundles/honor_word/honor_word_02_01_02",
+      "sha256": "3d66210eed491dd08b1b5e6358c49e40ce259421a630bef11eaeae1fadda4398",
+      "size": 4178
+    },
+    {
+      "bundleName": "honor_word/honor_word_02_01_03",
+      "path": "bundles/honor_word/honor_word_02_01_03",
+      "sha256": "cd4677c6f90e0ce8b8f5fc518c5c26afd7008621fb28c5afa0ec659242fcc2ea",
+      "size": 4597
+    },
+    {
+      "bundleName": "honor_word/honor_word_02_01_04",
+      "path": "bundles/honor_word/honor_word_02_01_04",
+      "sha256": "3b83d8b6373731d9c92922dda4b40f9a33123323a89e4a41a33aff98fb2f1bd3",
+      "size": 4611
+    },
+    {
+      "bundleName": "honor_word/honor_word_02_02_01",
+      "path": "bundles/honor_word/honor_word_02_02_01",
+      "sha256": "73be159eafa4279510272e0a2e329a8f94ceb19f0d3fb1766c4e26c5724bef9c",
+      "size": 3818
+    },
+    {
+      "bundleName": "honor_word/honor_word_02_02_02",
+      "path": "bundles/honor_word/honor_word_02_02_02",
+      "sha256": "9ffd02bbf7844f2118d757382082c4f95ccb10d27456ae57d5e69ab4ede1c531",
+      "size": 3976
+    },
+    {
+      "bundleName": "honor_word/honor_word_02_02_03",
+      "path": "bundles/honor_word/honor_word_02_02_03",
+      "sha256": "5cc6e07c32720c8322c7bed056a8263d3ced9f4bfa5d448347eaa329eccd107e",
+      "size": 4255
+    },
+    {
+      "bundleName": "honor_word/honor_word_02_02_04",
+      "path": "bundles/honor_word/honor_word_02_02_04",
+      "sha256": "4a32d7690e8286cc7cb79dfe80db0602a4329b213ec41d74c5bc9cfb898f17f7",
+      "size": 4301
+    },
+    {
+      "bundleName": "honor_word/honor_word_03_01_01",
+      "path": "bundles/honor_word/honor_word_03_01_01",
+      "sha256": "3c53d98b8039f96be987cea17ac7ca7ed549cc2eaa76613391fb4852e6c0ccb5",
+      "size": 4052
+    },
+    {
+      "bundleName": "honor_word/honor_word_03_01_02",
+      "path": "bundles/honor_word/honor_word_03_01_02",
+      "sha256": "a6f7398220c6924a08dd3a6b48572bf7d227f588e38c401a92ce2cc554b3a856",
+      "size": 4228
+    },
+    {
+      "bundleName": "honor_word/honor_word_03_01_03",
+      "path": "bundles/honor_word/honor_word_03_01_03",
+      "sha256": "ddeb5e807a5add64a4db33ee4e8d36ef895cceb98a3ad703d3527a0e640543eb",
+      "size": 4651
+    },
+    {
+      "bundleName": "honor_word/honor_word_03_01_04",
+      "path": "bundles/honor_word/honor_word_03_01_04",
+      "sha256": "edb4f0ebfb44ab2a8b44ddb0df85c315a1109ed546ed7c178f3bed6bb7fa7913",
+      "size": 4710
+    },
+    {
+      "bundleName": "honor_word/honor_word_03_02_01",
+      "path": "bundles/honor_word/honor_word_03_02_01",
+      "sha256": "ac5efadd0650d3768cb80365b1b1ba140f98c41abef21da8fee317453dafc0f8",
+      "size": 3915
+    },
+    {
+      "bundleName": "honor_word/honor_word_03_02_02",
+      "path": "bundles/honor_word/honor_word_03_02_02",
+      "sha256": "b27d8de8d6e29b9071c4d60590f28f33a4d1b6a8d54f7333d962319e4b760252",
+      "size": 4015
+    },
+    {
+      "bundleName": "honor_word/honor_word_03_02_03",
+      "path": "bundles/honor_word/honor_word_03_02_03",
+      "sha256": "228d8bb47aa57d0387942e63abcd6444e5e7ffbb8df429c02375e2dae4c1bab6",
+      "size": 4318
+    },
+    {
+      "bundleName": "honor_word/honor_word_03_02_04",
+      "path": "bundles/honor_word/honor_word_03_02_04",
+      "sha256": "5f2ac2615f919dc59677392de8839a8ea51bd817160adbb635f206632b2f228f",
+      "size": 4393
+    },
+    {
+      "bundleName": "honor_word/honor_word_04_01_01",
+      "path": "bundles/honor_word/honor_word_04_01_01",
+      "sha256": "923cffb257338b8e8b70dbc7f6b937024fcc843e940a01d874c9db15cb09a802",
+      "size": 4036
+    },
+    {
+      "bundleName": "honor_word/honor_word_04_01_02",
+      "path": "bundles/honor_word/honor_word_04_01_02",
+      "sha256": "5539b3d4db2d26218ea45e78196adfe525de5e7f0958230a1f01f46caa29b6c6",
+      "size": 4256
+    },
+    {
+      "bundleName": "honor_word/honor_word_04_01_03",
+      "path": "bundles/honor_word/honor_word_04_01_03",
+      "sha256": "7790134f0c9c9b892980cbf9207e80ac27ca37cde359de0f1fd1a92f4cdb9d06",
+      "size": 4631
+    },
+    {
+      "bundleName": "honor_word/honor_word_04_01_04",
+      "path": "bundles/honor_word/honor_word_04_01_04",
+      "sha256": "cdf573c445c010d173e632f1d489ef53cb8c27035589436cc4d5906e81012b75",
+      "size": 4740
+    },
+    {
+      "bundleName": "honor_word/honor_word_04_02_01",
+      "path": "bundles/honor_word/honor_word_04_02_01",
+      "sha256": "20165ffc1676fd78d9ff973e0fa235def0aed0aa55f3b7f06c48bfb1789c517e",
+      "size": 3870
+    },
+    {
+      "bundleName": "honor_word/honor_word_04_02_02",
+      "path": "bundles/honor_word/honor_word_04_02_02",
+      "sha256": "b3ddbb29a69b975bf0fe1a3193d1acc9d4c66deab2558f4fcc99a14c452f4c9f",
+      "size": 4025
+    },
+    {
+      "bundleName": "honor_word/honor_word_04_02_03",
+      "path": "bundles/honor_word/honor_word_04_02_03",
+      "sha256": "dab967768ba6b7fe5d27f83126d0f8ef7c7b14173bfe52145b22c346693faac2",
+      "size": 4398
+    },
+    {
+      "bundleName": "honor_word/honor_word_04_02_04",
+      "path": "bundles/honor_word/honor_word_04_02_04",
+      "sha256": "15d44c2a4c8d7d28b26eea7e000d5261fdfa69562d1c417f6bdb1e90151bfbf0",
+      "size": 4433
+    },
+    {
+      "bundleName": "honor_word/honor_word_05_01_01",
+      "path": "bundles/honor_word/honor_word_05_01_01",
+      "sha256": "87f1004c7d590c0263e6b3d08dfdff12cf794d6de1cf196cf32bd301e4559058",
+      "size": 4267
+    },
+    {
+      "bundleName": "honor_word/honor_word_05_01_02",
+      "path": "bundles/honor_word/honor_word_05_01_02",
+      "sha256": "c867cff9e4d5d76f92eb9ec0ae802f85a4e11fd9177a71733aab69607c902ccf",
+      "size": 4469
+    },
+    {
+      "bundleName": "honor_word/honor_word_05_01_03",
+      "path": "bundles/honor_word/honor_word_05_01_03",
+      "sha256": "08ba91ed7e6870f66232ee12a517d9518670ee9cd7d28ab7bce1684073a557f2",
+      "size": 4867
+    },
+    {
+      "bundleName": "honor_word/honor_word_05_01_04",
+      "path": "bundles/honor_word/honor_word_05_01_04",
+      "sha256": "d7c18049a78a4e1f155444fa2fb67d5b837fecfbf997484869b58f044353eb26",
+      "size": 5013
+    },
+    {
+      "bundleName": "honor_word/honor_word_05_02_01",
+      "path": "bundles/honor_word/honor_word_05_02_01",
+      "sha256": "c4d58f8563c1ac69cc987c4997211f52f9c9315cc089a1e712b74f57929d6f9a",
+      "size": 4143
+    },
+    {
+      "bundleName": "honor_word/honor_word_05_02_02",
+      "path": "bundles/honor_word/honor_word_05_02_02",
+      "sha256": "a814a2ff7e1e823879c7448cf5f8479d9b60edf04eda409cac89b31d88f15956",
+      "size": 4227
+    },
+    {
+      "bundleName": "honor_word/honor_word_05_02_03",
+      "path": "bundles/honor_word/honor_word_05_02_03",
+      "sha256": "0b00791f522229b4b628b9ee15e2e2df8331c8240a5aae16d25ed37edf3606aa",
+      "size": 4670
+    },
+    {
+      "bundleName": "honor_word/honor_word_05_02_04",
+      "path": "bundles/honor_word/honor_word_05_02_04",
+      "sha256": "7be147958d6ab2a3d5cfe4aeabdfdcb9eb3790787f1971458665f87dcf5bda2a",
+      "size": 4841
+    },
+    {
+      "bundleName": "honor_word/honor_word_06_01_01",
+      "path": "bundles/honor_word/honor_word_06_01_01",
+      "sha256": "581a6ff0eeb6010407cf027ef30f23da735f8d69a3c6d0deb44702e107a4da3a",
+      "size": 3692
+    },
+    {
+      "bundleName": "honor_word/honor_word_06_01_02",
+      "path": "bundles/honor_word/honor_word_06_01_02",
+      "sha256": "a14cacc7b9806edc3737779b9759ed2a5d6f967778b46c88b7cc34ce213ff758",
+      "size": 3770
+    },
+    {
+      "bundleName": "honor_word/honor_word_06_01_03",
+      "path": "bundles/honor_word/honor_word_06_01_03",
+      "sha256": "d3d6d9a21b27d12a0363afcda14f22585fdbd1cd323c885421ee8af220a0c869",
+      "size": 4168
+    },
+    {
+      "bundleName": "honor_word/honor_word_06_01_04",
+      "path": "bundles/honor_word/honor_word_06_01_04",
+      "sha256": "654b2e015c423d3998206277e1e23eeb1df855fe582d10d8152d218d65c449a2",
+      "size": 4236
+    },
+    {
+      "bundleName": "honor_word/honor_word_06_02_01",
+      "path": "bundles/honor_word/honor_word_06_02_01",
+      "sha256": "420f7ec8814b2aec1ad2847e65c1f000833a57cc1d81fc30ff2367a4a5b765a0",
+      "size": 3417
+    },
+    {
+      "bundleName": "honor_word/honor_word_06_02_02",
+      "path": "bundles/honor_word/honor_word_06_02_02",
+      "sha256": "3d8be082006fa95929518e9074719fc505d4f51dec34f5e1fd975b28b20b0703",
+      "size": 3559
+    },
+    {
+      "bundleName": "honor_word/honor_word_06_02_03",
+      "path": "bundles/honor_word/honor_word_06_02_03",
+      "sha256": "4b3737aeec078a6a701ec8c8a1d931013bd6e548662a613c3b2a1ec4134f94f0",
+      "size": 3824
+    },
+    {
+      "bundleName": "honor_word/honor_word_06_02_04",
+      "path": "bundles/honor_word/honor_word_06_02_04",
+      "sha256": "f16bf122eaef4ca3403bed2b1b5f4ec052a7d240a720467d52d2ddc200f04a87",
+      "size": 3862
+    },
+    {
+      "bundleName": "honor_word/honor_word_07_01_01",
+      "path": "bundles/honor_word/honor_word_07_01_01",
+      "sha256": "c5139239222e24add7c9b5fd01106f991072ce45aa098044e9731a3c55ac3ee8",
+      "size": 3976
+    },
+    {
+      "bundleName": "honor_word/honor_word_07_01_02",
+      "path": "bundles/honor_word/honor_word_07_01_02",
+      "sha256": "fc3f4a92115c56e87fe90618b91c93f882cc896ceb1898ec94ff8e290ca8bc09",
+      "size": 4164
+    },
+    {
+      "bundleName": "honor_word/honor_word_07_01_03",
+      "path": "bundles/honor_word/honor_word_07_01_03",
+      "sha256": "7ca4aca3f5d5555459f72b2f4644e09a738e9df6b996aa21262aa783e976484b",
+      "size": 4589
+    },
+    {
+      "bundleName": "honor_word/honor_word_07_01_04",
+      "path": "bundles/honor_word/honor_word_07_01_04",
+      "sha256": "d6a2c7ee2fc7ee6f05f691eebb35daf78e5b97fd1efca62cfc4348acdf45f193",
+      "size": 4820
+    },
+    {
+      "bundleName": "honor_word/honor_word_07_02_01",
+      "path": "bundles/honor_word/honor_word_07_02_01",
+      "sha256": "7e5ed6e85d3456c85f4b25d33378b3687d845ccadfd0312777158a5559f68f76",
+      "size": 3825
+    },
+    {
+      "bundleName": "honor_word/honor_word_07_02_02",
+      "path": "bundles/honor_word/honor_word_07_02_02",
+      "sha256": "a71934901ef0879a0f267d615a202ea6f1f2edcbc54941d65fb0c2ada28e138f",
+      "size": 3987
+    },
+    {
+      "bundleName": "honor_word/honor_word_07_02_03",
+      "path": "bundles/honor_word/honor_word_07_02_03",
+      "sha256": "be7765e0e8133ad27a536d183eca38c648f9b5ed941a1d86c97f18261bde04d1",
+      "size": 4277
+    },
+    {
+      "bundleName": "honor_word/honor_word_07_02_04",
+      "path": "bundles/honor_word/honor_word_07_02_04",
+      "sha256": "7bfda7a3f3816deef264374dd57397840ba5cb6d8d700b6ff7afe92923fdd215",
+      "size": 4474
+    },
+    {
+      "bundleName": "honor_word/honor_word_08_01_01",
+      "path": "bundles/honor_word/honor_word_08_01_01",
+      "sha256": "3be67ab717fbbe1867d3dd47eae263baddd400ca1afe2e9640b869220e9fc545",
+      "size": 3697
+    },
+    {
+      "bundleName": "honor_word/honor_word_08_01_02",
+      "path": "bundles/honor_word/honor_word_08_01_02",
+      "sha256": "41937612d1fa308eb59f833bed8b2c668a9708cb8606a7c425f0d41728ec0e11",
+      "size": 3769
+    },
+    {
+      "bundleName": "honor_word/honor_word_08_01_03",
+      "path": "bundles/honor_word/honor_word_08_01_03",
+      "sha256": "61d532cad1c326f83dff06d64d1c54c353ab4b72b15b42f44961af3bed938eeb",
+      "size": 4084
+    },
+    {
+      "bundleName": "honor_word/honor_word_08_01_04",
+      "path": "bundles/honor_word/honor_word_08_01_04",
+      "sha256": "110245767cfd0aef493b62c4d4cba91ee0b481b852cad1e864c3fdd1093bcdb7",
+      "size": 4128
+    },
+    {
+      "bundleName": "honor_word/honor_word_08_02_01",
+      "path": "bundles/honor_word/honor_word_08_02_01",
+      "sha256": "30e0e9e33d2b4ad21bae1d0140256fbd4385e9ce5d1fa6c888e869f0b7ad6fbf",
+      "size": 3424
+    },
+    {
+      "bundleName": "honor_word/honor_word_08_02_02",
+      "path": "bundles/honor_word/honor_word_08_02_02",
+      "sha256": "cefa5e47d592ba7c0f4fab7f9c0c9355e27528d8bb74780de5842422b5809e0f",
+      "size": 3519
+    },
+    {
+      "bundleName": "honor_word/honor_word_08_02_03",
+      "path": "bundles/honor_word/honor_word_08_02_03",
+      "sha256": "611f8a4aa5b94af5c456f1534253973bb5eff86f8920bb6cbf454e3dd04fc259",
+      "size": 3772
+    },
+    {
+      "bundleName": "honor_word/honor_word_08_02_04",
+      "path": "bundles/honor_word/honor_word_08_02_04",
+      "sha256": "062e0a0242f18ef7a0ef12aec97639f291573d18cf2b9576c3dcc6c3fe4dbe03",
+      "size": 3850
+    },
+    {
+      "bundleName": "honor_word/honor_word_09_01_01",
+      "path": "bundles/honor_word/honor_word_09_01_01",
+      "sha256": "d62e84ca2005a11d0615ff60be7662c53e0ce23db22bb70d946057cb0384a9f0",
+      "size": 4323
+    },
+    {
+      "bundleName": "honor_word/honor_word_09_01_02",
+      "path": "bundles/honor_word/honor_word_09_01_02",
+      "sha256": "d5190e52463086680b4bbc006ef3ece8ccf9fe38d87540d0044b5b49c560cac1",
+      "size": 4441
+    },
+    {
+      "bundleName": "honor_word/honor_word_09_01_03",
+      "path": "bundles/honor_word/honor_word_09_01_03",
+      "sha256": "49f8554a53151046151a149bfda9d3ff66c099fccbf9d71029774f7df5628805",
+      "size": 4937
+    },
+    {
+      "bundleName": "honor_word/honor_word_09_01_04",
+      "path": "bundles/honor_word/honor_word_09_01_04",
+      "sha256": "c0615045594310eccf419587c0d0880976f40fc56699b784e70c41508101efc9",
+      "size": 5031
+    },
+    {
+      "bundleName": "honor_word/honor_word_09_02_01",
+      "path": "bundles/honor_word/honor_word_09_02_01",
+      "sha256": "7466248917a923ccfecd2d3914173a6a69451ff31410190940a0a870979da720",
+      "size": 4147
+    },
+    {
+      "bundleName": "honor_word/honor_word_09_02_02",
+      "path": "bundles/honor_word/honor_word_09_02_02",
+      "sha256": "2ec217576de2fe4806b8697cf9842984cbbe8d96fd0103a70a2cdb9e8c4a8b18",
+      "size": 4276
+    },
+    {
+      "bundleName": "honor_word/honor_word_09_02_03",
+      "path": "bundles/honor_word/honor_word_09_02_03",
+      "sha256": "9e7a112321a9fa5234e1c3122d0657eb0efcaf4894387fa6fe12b20bebe50f92",
+      "size": 4659
+    },
+    {
+      "bundleName": "honor_word/honor_word_09_02_04",
+      "path": "bundles/honor_word/honor_word_09_02_04",
+      "sha256": "45c10f7bb65441d12ef65409485fe16e6ef9fd1ae064805130b40cfa92b5a4a2",
+      "size": 4820
+    },
+    {
+      "bundleName": "honor_word/honor_word_10_01_01",
+      "path": "bundles/honor_word/honor_word_10_01_01",
+      "sha256": "2f4891ae1f7f4000be5bda9d16302c97c16badf89ba3d3edb2dc289060491091",
+      "size": 3684
+    },
+    {
+      "bundleName": "honor_word/honor_word_10_01_02",
+      "path": "bundles/honor_word/honor_word_10_01_02",
+      "sha256": "3bff20b5e811a73d3cfab5bd80e87c056a8fbdd2a764fa152dc3f135f884b739",
+      "size": 3798
+    },
+    {
+      "bundleName": "honor_word/honor_word_10_01_03",
+      "path": "bundles/honor_word/honor_word_10_01_03",
+      "sha256": "ab83447c4be03915226fa502690160d060f5c19b4f806e7cc012beb784922fd0",
+      "size": 4133
+    },
+    {
+      "bundleName": "honor_word/honor_word_10_01_04",
+      "path": "bundles/honor_word/honor_word_10_01_04",
+      "sha256": "136d883d943043e96d55890c9d8c028a8e76e2d64ccbd42395bf2c5ca81ed4ae",
+      "size": 4212
+    },
+    {
+      "bundleName": "honor_word/honor_word_10_02_01",
+      "path": "bundles/honor_word/honor_word_10_02_01",
+      "sha256": "366e20db3ac72b700aa0a918b41897a235b0730fd77015e651eea05761860973",
+      "size": 3518
+    },
+    {
+      "bundleName": "honor_word/honor_word_10_02_02",
+      "path": "bundles/honor_word/honor_word_10_02_02",
+      "sha256": "5cbae4720a67490d203a7fb222bd142c18ded623603eb5f2930f47b4d0d68d66",
+      "size": 3616
+    },
+    {
+      "bundleName": "honor_word/honor_word_10_02_03",
+      "path": "bundles/honor_word/honor_word_10_02_03",
+      "sha256": "1a0d94f6a1ca8aef90cb91b1fc21da9e2ee7466ccf4403cba1f47b2f7fff7610",
+      "size": 3862
+    },
+    {
+      "bundleName": "honor_word/honor_word_10_02_04",
+      "path": "bundles/honor_word/honor_word_10_02_04",
+      "sha256": "7e52443a006078b713ef6b76caab9aeb4537632b7c6739ea264d25f83b3da64b",
+      "size": 3920
+    },
+    {
+      "bundleName": "honor_word/honor_word_11_01_01",
+      "path": "bundles/honor_word/honor_word_11_01_01",
+      "sha256": "7def346c92112bb2736063536aaad8240bc81ef40b94a6ea49d5080a3ceaf187",
+      "size": 4018
+    },
+    {
+      "bundleName": "honor_word/honor_word_11_01_02",
+      "path": "bundles/honor_word/honor_word_11_01_02",
+      "sha256": "174f39fbd071f93c161446f1940f61322004b349364e656bd52ac5118940b123",
+      "size": 4158
+    },
+    {
+      "bundleName": "honor_word/honor_word_11_01_03",
+      "path": "bundles/honor_word/honor_word_11_01_03",
+      "sha256": "66d4962c9f13f66fb806018ada7605bdba4e859fa7018a6cee9138655a4168d6",
+      "size": 4614
+    },
+    {
+      "bundleName": "honor_word/honor_word_11_01_04",
+      "path": "bundles/honor_word/honor_word_11_01_04",
+      "sha256": "8f5f41da8f09168d7a2772fc0059b7f3ab5b37a55c56f40bb0b81870e03f9d27",
+      "size": 4689
+    },
+    {
+      "bundleName": "honor_word/honor_word_11_02_01",
+      "path": "bundles/honor_word/honor_word_11_02_01",
+      "sha256": "ccc32a29623bf47ed558a0a4b6eb476b08770eca2b37e156b4eaec34d9b3b400",
+      "size": 3834
+    },
+    {
+      "bundleName": "honor_word/honor_word_11_02_02",
+      "path": "bundles/honor_word/honor_word_11_02_02",
+      "sha256": "f2c407422870c20be4ad06457670b536341e341515a41e16d5f029d9dd91bfb2",
+      "size": 3999
+    },
+    {
+      "bundleName": "honor_word/honor_word_11_02_03",
+      "path": "bundles/honor_word/honor_word_11_02_03",
+      "sha256": "8862f300da77e7d7d208effb4e537461c69cfc13aaff549822cff1d4fd6c43e9",
+      "size": 4290
+    },
+    {
+      "bundleName": "honor_word/honor_word_11_02_04",
+      "path": "bundles/honor_word/honor_word_11_02_04",
+      "sha256": "a2b369128995e9070c75d89985a9d7505c665ae73318bd4f3226e626fad6c057",
+      "size": 4425
+    },
+    {
+      "bundleName": "honor_word/honor_word_12_01_01",
+      "path": "bundles/honor_word/honor_word_12_01_01",
+      "sha256": "5e42c096fa6fa5fad76fb316503bcd64763f8b6a04084435e33510d3d2425fe6",
+      "size": 4049
+    },
+    {
+      "bundleName": "honor_word/honor_word_12_01_02",
+      "path": "bundles/honor_word/honor_word_12_01_02",
+      "sha256": "8b1dda90481c9e8ad9d26be6f5bfe1b749a70f0f9e3ccdf1f16f3ef150ee8192",
+      "size": 4191
+    },
+    {
+      "bundleName": "honor_word/honor_word_12_01_03",
+      "path": "bundles/honor_word/honor_word_12_01_03",
+      "sha256": "1c56c0ac54e17420b44425599c88dec87a6225b6f513c06deb1196b775dbd450",
+      "size": 4630
+    },
+    {
+      "bundleName": "honor_word/honor_word_12_01_04",
+      "path": "bundles/honor_word/honor_word_12_01_04",
+      "sha256": "be80fbdcbcc27ea732464a558e740d6ceabdba3df705c3931d43d7e37bc6f4dd",
+      "size": 4690
+    },
+    {
+      "bundleName": "honor_word/honor_word_12_02_01",
+      "path": "bundles/honor_word/honor_word_12_02_01",
+      "sha256": "e2a9c4c87ca1b09aead112e166e4880c0eed70c2ff12bd3ead46d77553809971",
+      "size": 3886
+    },
+    {
+      "bundleName": "honor_word/honor_word_12_02_02",
+      "path": "bundles/honor_word/honor_word_12_02_02",
+      "sha256": "73852b70cabbe2fa465e308e3084968638239fbf9421c965f20817f9ff658ff7",
+      "size": 4015
+    },
+    {
+      "bundleName": "honor_word/honor_word_12_02_03",
+      "path": "bundles/honor_word/honor_word_12_02_03",
+      "sha256": "16fd75c944521e786afd98a651106cbf2b4aa3f3736d539067ef3a82e826bab2",
+      "size": 4314
+    },
+    {
+      "bundleName": "honor_word/honor_word_12_02_04",
+      "path": "bundles/honor_word/honor_word_12_02_04",
+      "sha256": "e654a33b1d89bbb699eda4499aa1c8704221c672d5c535f1f6ee65f3d89faf2e",
+      "size": 4387
+    },
+    {
+      "bundleName": "honor_word/honor_word_13_01_01",
+      "path": "bundles/honor_word/honor_word_13_01_01",
+      "sha256": "cc4ec69529e545aa7045b623b5cdedf4f2db5f74365cc88ed1b8e1f0d4f31bad",
+      "size": 3597
+    },
+    {
+      "bundleName": "honor_word/honor_word_13_01_02",
+      "path": "bundles/honor_word/honor_word_13_01_02",
+      "sha256": "ba6968aa3aa7343330f6eabbf647a046691fa20d9dd573eb15ffdcc8403b1e4f",
+      "size": 3759
+    },
+    {
+      "bundleName": "honor_word/honor_word_13_01_03",
+      "path": "bundles/honor_word/honor_word_13_01_03",
+      "sha256": "62a0cec5da9972d5524df5acd31bb706acdbd305da5e620c4a4ed26477040a35",
+      "size": 4101
+    },
+    {
+      "bundleName": "honor_word/honor_word_13_01_04",
+      "path": "bundles/honor_word/honor_word_13_01_04",
+      "sha256": "ef1a84014823184f7801bf35099e304fe47b87721c0f45232187f822082413ce",
+      "size": 4086
+    },
+    {
+      "bundleName": "honor_word/honor_word_13_02_01",
+      "path": "bundles/honor_word/honor_word_13_02_01",
+      "sha256": "e41d469ddccd31d682434af5acb6d0bcee081f6895d811831500e060ee431ce7",
+      "size": 3423
+    },
+    {
+      "bundleName": "honor_word/honor_word_13_02_02",
+      "path": "bundles/honor_word/honor_word_13_02_02",
+      "sha256": "50ef75a8e5ad17c62c4ef2d0f7fb9887b907348d1d38b7b09930fa605f0b77eb",
+      "size": 3557
+    },
+    {
+      "bundleName": "honor_word/honor_word_13_02_03",
+      "path": "bundles/honor_word/honor_word_13_02_03",
+      "sha256": "fe4377bb92bb78b82789b9bb238c54a166f714d94ce6b936b8e6d9f9107d4ed2",
+      "size": 3817
+    },
+    {
+      "bundleName": "honor_word/honor_word_13_02_04",
+      "path": "bundles/honor_word/honor_word_13_02_04",
+      "sha256": "d2e1d83b10e4eec5b2131a06458509cfb0e1b46e9db1f4df43f77250bff95fcc",
+      "size": 3798
+    },
+    {
+      "bundleName": "honor_word/honor_word_14_01_01",
+      "path": "bundles/honor_word/honor_word_14_01_01",
+      "sha256": "a908ee514eecbe1a2610270a989f4a6caaf69fa27d2f96cbf5058af305da6f9c",
+      "size": 3954
+    },
+    {
+      "bundleName": "honor_word/honor_word_14_01_02",
+      "path": "bundles/honor_word/honor_word_14_01_02",
+      "sha256": "a127e2a88defa627ec5aa3bc24b40f8663745cc662daca9da46c35726c26ff44",
+      "size": 4103
+    },
+    {
+      "bundleName": "honor_word/honor_word_14_01_03",
+      "path": "bundles/honor_word/honor_word_14_01_03",
+      "sha256": "aed1db53cd818b7c035a8375ec06af21abaa91bcd3a20e8e177cb9aeead8341f",
+      "size": 4516
+    },
+    {
+      "bundleName": "honor_word/honor_word_14_01_04",
+      "path": "bundles/honor_word/honor_word_14_01_04",
+      "sha256": "2cd5cca4de3497e3f9abde751a5392dd2d3fc0cb7209a86d4d8f2483eca24590",
+      "size": 4640
+    },
+    {
+      "bundleName": "honor_word/honor_word_14_02_01",
+      "path": "bundles/honor_word/honor_word_14_02_01",
+      "sha256": "3f993a0b50dbae35a68102d2b6fe0d729605f941365f30c5af37a2856e515bfa",
+      "size": 3771
+    },
+    {
+      "bundleName": "honor_word/honor_word_14_02_02",
+      "path": "bundles/honor_word/honor_word_14_02_02",
+      "sha256": "3d958ab9ae70eb18e3f7528e600e89e70b94357480508fdca3be81742d74de45",
+      "size": 3938
+    },
+    {
+      "bundleName": "honor_word/honor_word_14_02_03",
+      "path": "bundles/honor_word/honor_word_14_02_03",
+      "sha256": "809da874ff778d394f20fabb7b0e3d958d2134110d3286f7bd68da084a33d053",
+      "size": 4208
+    },
+    {
+      "bundleName": "honor_word/honor_word_14_02_04",
+      "path": "bundles/honor_word/honor_word_14_02_04",
+      "sha256": "e0c409f07258df6c70df3b282539efc4cd3f8b95e7253feec3252b1040f98d0f",
+      "size": 4377
+    },
+    {
+      "bundleName": "honor_word/honor_word_15_01_01",
+      "path": "bundles/honor_word/honor_word_15_01_01",
+      "sha256": "8a11b45bb29d5b57ee8c7c30e17761d795d210404e0617d098ec9b27e35447a6",
+      "size": 3978
+    },
+    {
+      "bundleName": "honor_word/honor_word_15_01_02",
+      "path": "bundles/honor_word/honor_word_15_01_02",
+      "sha256": "be5cd1fc0a153f204558b6b1a63d7c17ba42c97d7c06f858231a87ead64d6b86",
+      "size": 4021
+    },
+    {
+      "bundleName": "honor_word/honor_word_15_01_03",
+      "path": "bundles/honor_word/honor_word_15_01_03",
+      "sha256": "0475e3eca0392549e5cc60bcbc7978f1bfabf7d330b4f75969414e72f9180ddc",
+      "size": 4584
+    },
+    {
+      "bundleName": "honor_word/honor_word_15_01_04",
+      "path": "bundles/honor_word/honor_word_15_01_04",
+      "sha256": "36b99e08c3f46ef95dbfe704f05c7a377ec6eb5103f40a39836bd0f2a1e5f6f3",
+      "size": 4662
+    },
+    {
+      "bundleName": "honor_word/honor_word_15_02_01",
+      "path": "bundles/honor_word/honor_word_15_02_01",
+      "sha256": "5cdc938f38150f032c6459c59ee61a1be77bb2e1e869e4315156728dfe2eeeb7",
+      "size": 3820
+    },
+    {
+      "bundleName": "honor_word/honor_word_15_02_02",
+      "path": "bundles/honor_word/honor_word_15_02_02",
+      "sha256": "71ae9ea71aa69c238f4bdeb719cb30bd8364514a5b00e3b31f3f87ecfd9933a6",
+      "size": 3888
+    },
+    {
+      "bundleName": "honor_word/honor_word_15_02_03",
+      "path": "bundles/honor_word/honor_word_15_02_03",
+      "sha256": "c0557b8d06d9e9ca9be1ff04298b3c2233bd103ae2eee93d73a8a24d1671e8c6",
+      "size": 4303
+    },
+    {
+      "bundleName": "honor_word/honor_word_15_02_04",
+      "path": "bundles/honor_word/honor_word_15_02_04",
+      "sha256": "35689cebf5d8347181f5cd07be6965bdd15d01a72abb8e7324afe986368a8cb2",
+      "size": 4363
+    },
+    {
+      "bundleName": "honor_word/honor_word_16_01_01",
+      "path": "bundles/honor_word/honor_word_16_01_01",
+      "sha256": "71df01097a41125fe6483c402c2ebcd2cad34b3aede6cb03ac367637becc41f8",
+      "size": 3663
+    },
+    {
+      "bundleName": "honor_word/honor_word_16_01_02",
+      "path": "bundles/honor_word/honor_word_16_01_02",
+      "sha256": "223ac31ac335a5f27cf20ba5ac691a24e1390c8f011676191d0a01722c8dc339",
+      "size": 3789
+    },
+    {
+      "bundleName": "honor_word/honor_word_16_01_03",
+      "path": "bundles/honor_word/honor_word_16_01_03",
+      "sha256": "de5443a23a1d4c8dc8875666fddb77286f9784d9ae982da5b35a832c72a0a810",
+      "size": 4178
+    },
+    {
+      "bundleName": "honor_word/honor_word_16_01_04",
+      "path": "bundles/honor_word/honor_word_16_01_04",
+      "sha256": "5ce5874e7e9ce45b79cf788c86fdf9bc412c58d0b6f6fa2f5d76cdd00bc0fc1c",
+      "size": 4302
+    },
+    {
+      "bundleName": "honor_word/honor_word_16_02_01",
+      "path": "bundles/honor_word/honor_word_16_02_01",
+      "sha256": "a2941444e202f8ad0fd244019d9644436a61e0ef8bf5f283d512a8f5b790555b",
+      "size": 3426
+    },
+    {
+      "bundleName": "honor_word/honor_word_16_02_02",
+      "path": "bundles/honor_word/honor_word_16_02_02",
+      "sha256": "ba6b7266a40d05ae09eed605d99784f781f3def3849606fae080c7b695948587",
+      "size": 3604
+    },
+    {
+      "bundleName": "honor_word/honor_word_16_02_03",
+      "path": "bundles/honor_word/honor_word_16_02_03",
+      "sha256": "7d75a5a4f1a9186fe345530c16321381d049c06536f8c05d2a52271fe9092952",
+      "size": 3873
+    },
+    {
+      "bundleName": "honor_word/honor_word_16_02_04",
+      "path": "bundles/honor_word/honor_word_16_02_04",
+      "sha256": "665559189d2f9ab254424c0e7c25a7b44b64f20536a26487fa5592dd52169978",
+      "size": 3928
+    },
+    {
+      "bundleName": "honor_word/honor_word_17_01_01",
+      "path": "bundles/honor_word/honor_word_17_01_01",
+      "sha256": "3511ae7bf0532ef9f550342028a21b3cc591789c06d46c56d5c9f7ec8202d094",
+      "size": 3712
+    },
+    {
+      "bundleName": "honor_word/honor_word_17_01_02",
+      "path": "bundles/honor_word/honor_word_17_01_02",
+      "sha256": "6ae0661a9d90485a54fa65cb32e2e3bed142280998679794df8d990652fb26d9",
+      "size": 3826
+    },
+    {
+      "bundleName": "honor_word/honor_word_17_01_03",
+      "path": "bundles/honor_word/honor_word_17_01_03",
+      "sha256": "8c3b1fbd98cc44f20c6dc7c1034a9b6208502987c9a282dc99132d6fdc47a942",
+      "size": 4222
+    },
+    {
+      "bundleName": "honor_word/honor_word_17_01_04",
+      "path": "bundles/honor_word/honor_word_17_01_04",
+      "sha256": "7564c40ee4f68055556749ecebd3d76198e52d32bbd183b85969fd995428265c",
+      "size": 4264
+    },
+    {
+      "bundleName": "honor_word/honor_word_17_02_01",
+      "path": "bundles/honor_word/honor_word_17_02_01",
+      "sha256": "603b6676ec1a77f81abc242021908a845dba70e446fce481e2580eee9bd756f5",
+      "size": 3498
+    },
+    {
+      "bundleName": "honor_word/honor_word_17_02_02",
+      "path": "bundles/honor_word/honor_word_17_02_02",
+      "sha256": "88add4189fb3559074e57ba03f21d7e1da92421280ca9909a98170ffee17c772",
+      "size": 3643
+    },
+    {
+      "bundleName": "honor_word/honor_word_17_02_03",
+      "path": "bundles/honor_word/honor_word_17_02_03",
+      "sha256": "7b8e11a249d139d80f420aa9d8e06bf3d1277d6dd4f6b1b3807493dd75fc35b4",
+      "size": 3932
+    },
+    {
+      "bundleName": "honor_word/honor_word_17_02_04",
+      "path": "bundles/honor_word/honor_word_17_02_04",
+      "sha256": "0ab8de470b766f4e9eeeae0dc5681140806888ffa26006b7858df01f1eca356d",
+      "size": 3952
+    },
+    {
+      "bundleName": "honor_word/honor_word_18_01_01",
+      "path": "bundles/honor_word/honor_word_18_01_01",
+      "sha256": "d82af32eecabc7f63d69894b92f029724b8203bef6d460f157428ef97a77e0da",
+      "size": 4374
+    },
+    {
+      "bundleName": "honor_word/honor_word_18_01_02",
+      "path": "bundles/honor_word/honor_word_18_01_02",
+      "sha256": "8f321cef254791c9cce3ce9533be8c2ed607f17a624bf9208a1cec0e14129ce6",
+      "size": 4472
+    },
+    {
+      "bundleName": "honor_word/honor_word_18_01_03",
+      "path": "bundles/honor_word/honor_word_18_01_03",
+      "sha256": "ed636aa4439c5ebeeae6ad3ba819f68a1913cdfb9fa56808914d21453fc8e28b",
+      "size": 4983
+    },
+    {
+      "bundleName": "honor_word/honor_word_18_01_04",
+      "path": "bundles/honor_word/honor_word_18_01_04",
+      "sha256": "e80c77e2134a82af44a611d5543c77dfbe616b2f815cae90245720261c9ca081",
+      "size": 5099
+    },
+    {
+      "bundleName": "honor_word/honor_word_18_02_01",
+      "path": "bundles/honor_word/honor_word_18_02_01",
+      "sha256": "21ea0d91dfe25c49bee0fc0df1d12ef64ffe77ae39872844500287d934ef0ecf",
+      "size": 4139
+    },
+    {
+      "bundleName": "honor_word/honor_word_18_02_02",
+      "path": "bundles/honor_word/honor_word_18_02_02",
+      "sha256": "bba2b24c873923172c51ecb2f7651455e87d81ac136d9da2a37bc9dce4e11195",
+      "size": 4299
+    },
+    {
+      "bundleName": "honor_word/honor_word_18_02_03",
+      "path": "bundles/honor_word/honor_word_18_02_03",
+      "sha256": "5d573cafa1559e9fe9aca1ab647b72535448344c2fdb8b03d06a1d34e037f754",
+      "size": 4766
+    },
+    {
+      "bundleName": "honor_word/honor_word_18_02_04",
+      "path": "bundles/honor_word/honor_word_18_02_04",
+      "sha256": "bd0631971d531a08cefbe156f3ca669dfcdeebde499e2882c946806823907b5f",
+      "size": 4848
+    },
+    {
+      "bundleName": "honor_word/honor_word_19_01_01",
+      "path": "bundles/honor_word/honor_word_19_01_01",
+      "sha256": "298e5ea21c41bc492f06e99c808c1621be2ba58195044b963e5fda7406c67cd2",
+      "size": 4110
+    },
+    {
+      "bundleName": "honor_word/honor_word_19_01_02",
+      "path": "bundles/honor_word/honor_word_19_01_02",
+      "sha256": "d41949f0d210b9bdf84f360215b4f40f782f6e012844d822a4d5d567777ffbf2",
+      "size": 4225
+    },
+    {
+      "bundleName": "honor_word/honor_word_19_01_03",
+      "path": "bundles/honor_word/honor_word_19_01_03",
+      "sha256": "88ecdcc52fe1b543b8cced4a8b5fab0af65234173e87c5257c789faf56f8c9d8",
+      "size": 4637
+    },
+    {
+      "bundleName": "honor_word/honor_word_19_01_04",
+      "path": "bundles/honor_word/honor_word_19_01_04",
+      "sha256": "fea9e5d746e3da27e8cff795904c78ec7152001913ca07347573960fa3718ebb",
+      "size": 4789
+    },
+    {
+      "bundleName": "honor_word/honor_word_19_02_01",
+      "path": "bundles/honor_word/honor_word_19_02_01",
+      "sha256": "39d475ea38cac33916a48516a47bd6f2fbe39d042421ed9cb82bb1f318a1cc99",
+      "size": 3987
+    },
+    {
+      "bundleName": "honor_word/honor_word_19_02_02",
+      "path": "bundles/honor_word/honor_word_19_02_02",
+      "sha256": "669c26a887cf0ee714a779e7d81fdc6ee1de105c141748a8e135a6d80c98ba68",
+      "size": 4022
+    },
+    {
+      "bundleName": "honor_word/honor_word_19_02_03",
+      "path": "bundles/honor_word/honor_word_19_02_03",
+      "sha256": "7f865ec22d93234cdfb11872d2a5086e88d7cd747a0e0d9dd9ef899ffe9c3f8d",
+      "size": 4335
+    },
+    {
+      "bundleName": "honor_word/honor_word_19_02_04",
+      "path": "bundles/honor_word/honor_word_19_02_04",
+      "sha256": "5adc2819b3ad31934b5118c5204ce31c29e02f029765ac2a0b0070913c52367b",
+      "size": 4436
+    },
+    {
+      "bundleName": "honor_word/honor_word_20_01_01",
+      "path": "bundles/honor_word/honor_word_20_01_01",
+      "sha256": "675447913498c059ec3a3b5d50aca9dcfa728db17133bc7f1b3e2961ee9c2a6f",
+      "size": 4045
+    },
+    {
+      "bundleName": "honor_word/honor_word_20_01_02",
+      "path": "bundles/honor_word/honor_word_20_01_02",
+      "sha256": "6010bdec88d29aa57288c2393e984b71ccea794656af0f3be0669e80ba1bdb9e",
+      "size": 4194
+    },
+    {
+      "bundleName": "honor_word/honor_word_20_01_03",
+      "path": "bundles/honor_word/honor_word_20_01_03",
+      "sha256": "41fa7c6da13957a1636972ac1a28ca7335eaec5cb752bc6492d85a08218f6034",
+      "size": 4625
+    },
+    {
+      "bundleName": "honor_word/honor_word_20_01_04",
+      "path": "bundles/honor_word/honor_word_20_01_04",
+      "sha256": "c307e67db51bd26b8dcb5cc53efc405298a2629c5a33d4a029a179f08ebea73f",
+      "size": 4726
+    },
+    {
+      "bundleName": "honor_word/honor_word_20_02_01",
+      "path": "bundles/honor_word/honor_word_20_02_01",
+      "sha256": "5aee16128543964fd03aff5145ee8b20d21ed489bdbb5493f0ccfccd21ca9c5d",
+      "size": 3846
+    },
+    {
+      "bundleName": "honor_word/honor_word_20_02_02",
+      "path": "bundles/honor_word/honor_word_20_02_02",
+      "sha256": "cb611cf766d95e39abe5e55d0cdeb348cffa6f4ceb5214afb44668421de919a9",
+      "size": 3947
+    },
+    {
+      "bundleName": "honor_word/honor_word_20_02_03",
+      "path": "bundles/honor_word/honor_word_20_02_03",
+      "sha256": "4f061a021784203ed5384db2c69420eca1c2ac90a275186b5d196fe88c542297",
+      "size": 4304
+    },
+    {
+      "bundleName": "honor_word/honor_word_20_02_04",
+      "path": "bundles/honor_word/honor_word_20_02_04",
+      "sha256": "548619fb982cdc7d4019dfa15ccf18fe58d2e6e255817ec66c3e35b8fcb0f67c",
+      "size": 4381
+    },
+    {
+      "bundleName": "honor_word/honor_word_21_01_01",
+      "path": "bundles/honor_word/honor_word_21_01_01",
+      "sha256": "9f6d0b37fa0892d7700772014dcd56f74cac252c27d05c9bf42051e516485030",
+      "size": 3923
+    },
+    {
+      "bundleName": "honor_word/honor_word_21_01_02",
+      "path": "bundles/honor_word/honor_word_21_01_02",
+      "sha256": "32f96034b5b3c26c84319731d52e3e62c8a8f6b52116b78c1a343c7e5b179ea5",
+      "size": 4079
+    },
+    {
+      "bundleName": "honor_word/honor_word_21_01_03",
+      "path": "bundles/honor_word/honor_word_21_01_03",
+      "sha256": "e79e5c992ac16a8bd438fca2c0f4ad4aeaa580071608af476499212f8808f482",
+      "size": 4540
+    },
+    {
+      "bundleName": "honor_word/honor_word_21_01_04",
+      "path": "bundles/honor_word/honor_word_21_01_04",
+      "sha256": "2a2744605ce0678528873633da059fce623121802225ac3adaef416ca03879b3",
+      "size": 4625
+    },
+    {
+      "bundleName": "honor_word/honor_word_21_02_01",
+      "path": "bundles/honor_word/honor_word_21_02_01",
+      "sha256": "cddddd4df997209ed17313d65d2b94a1fe467c5805031998860603f6413bb8c9",
+      "size": 3788
+    },
+    {
+      "bundleName": "honor_word/honor_word_21_02_02",
+      "path": "bundles/honor_word/honor_word_21_02_02",
+      "sha256": "62a03981b0681d9bab6544fc3585df8f6bf9c006f5e4d5d0cacebef0b7d896b0",
+      "size": 3916
+    },
+    {
+      "bundleName": "honor_word/honor_word_21_02_03",
+      "path": "bundles/honor_word/honor_word_21_02_03",
+      "sha256": "2e572e6c49a5327216edeff60f6a9b06f7a003c1fef7d8fac793e0fb21a68456",
+      "size": 4231
+    },
+    {
+      "bundleName": "honor_word/honor_word_21_02_04",
+      "path": "bundles/honor_word/honor_word_21_02_04",
+      "sha256": "4000b5b114dc9ce77b41bf37480f1b1935f96ac9936109acbaa137bb883ba7cb",
+      "size": 4288
+    },
+    {
+      "bundleName": "honor_word/honor_word_22_01_01",
+      "path": "bundles/honor_word/honor_word_22_01_01",
+      "sha256": "eb0abd6819d57f699182350b45c35d76cc4d56b827642069bb3e0b4786895156",
+      "size": 3938
+    },
+    {
+      "bundleName": "honor_word/honor_word_22_01_02",
+      "path": "bundles/honor_word/honor_word_22_01_02",
+      "sha256": "d169f2c6593abc07c0fa99cfa1e904e7435e0e10802f79dfa203477917b8419c",
+      "size": 4061
+    },
+    {
+      "bundleName": "honor_word/honor_word_22_01_03",
+      "path": "bundles/honor_word/honor_word_22_01_03",
+      "sha256": "241c687aff9f8f07b0db39fd50b20885bdb9963f5d319163b677e26d5ff24019",
+      "size": 4507
+    },
+    {
+      "bundleName": "honor_word/honor_word_22_01_04",
+      "path": "bundles/honor_word/honor_word_22_01_04",
+      "sha256": "afecb1ddb41c2e0c4153ed1d22ec92b9f333fe22a95a3e028aeb2d9ac162216e",
+      "size": 4580
+    },
+    {
+      "bundleName": "honor_word/honor_word_22_02_01",
+      "path": "bundles/honor_word/honor_word_22_02_01",
+      "sha256": "4a5ccc2ccaaa8de1116d854b0f5013406498e0ce05d7d1b5d283ed5b378a2bb0",
+      "size": 3754
+    },
+    {
+      "bundleName": "honor_word/honor_word_22_02_02",
+      "path": "bundles/honor_word/honor_word_22_02_02",
+      "sha256": "cbf5446f2a9c81e63ff4f4357d798adf2b4078dcc07097f4361c1c6bca01d3df",
+      "size": 3873
+    },
+    {
+      "bundleName": "honor_word/honor_word_22_02_03",
+      "path": "bundles/honor_word/honor_word_22_02_03",
+      "sha256": "fe12fcd86a1f756578c036d37ccf406e0f44f659e1d68e9678dff951fd821dd8",
+      "size": 4205
+    },
+    {
+      "bundleName": "honor_word/honor_word_22_02_04",
+      "path": "bundles/honor_word/honor_word_22_02_04",
+      "sha256": "e1ddf96d707b86995123fbcd335a1a94535a01211964dc026c3bb7c4478d27f8",
+      "size": 4214
+    },
+    {
+      "bundleName": "honor_word/honor_word_23_01_01",
+      "path": "bundles/honor_word/honor_word_23_01_01",
+      "sha256": "6ec1f574ddefcf88a58d4d223a0b7d3de0f25294e9b60d82b127f4a3b1946c93",
+      "size": 3759
+    },
+    {
+      "bundleName": "honor_word/honor_word_23_01_02",
+      "path": "bundles/honor_word/honor_word_23_01_02",
+      "sha256": "4099ece71faf5aed49f0d6f2527cdc0addffdaad31d7af2b3d201543a8a641b5",
+      "size": 4019
+    },
+    {
+      "bundleName": "honor_word/honor_word_23_01_03",
+      "path": "bundles/honor_word/honor_word_23_01_03",
+      "sha256": "1253400d3324ccf66a1aaad92457739a469ed42b56675c817604e4e1b080ad7a",
+      "size": 4405
+    },
+    {
+      "bundleName": "honor_word/honor_word_23_01_04",
+      "path": "bundles/honor_word/honor_word_23_01_04",
+      "sha256": "570a34fd27fd5e3fb4c4ebf2e1066a878476b243fc52f3a33ea97d3121c63f25",
+      "size": 4522
+    },
+    {
+      "bundleName": "honor_word/honor_word_23_02_01",
+      "path": "bundles/honor_word/honor_word_23_02_01",
+      "sha256": "09b2a2d6acb9f0b8728103f0f7bed5e3bfb0b0b613f151776dfa973c7f20255e",
+      "size": 3633
+    },
+    {
+      "bundleName": "honor_word/honor_word_23_02_02",
+      "path": "bundles/honor_word/honor_word_23_02_02",
+      "sha256": "a49ce1ee6fe9e2c770bbca913aab8a8e21e99e3693ac5edd4c907fc79eb648ed",
+      "size": 3854
+    },
+    {
+      "bundleName": "honor_word/honor_word_23_02_03",
+      "path": "bundles/honor_word/honor_word_23_02_03",
+      "sha256": "af3bffb0a307dfead7ad784a84d1c8f00cfbb268b77b8b2092ef0fd81d69f956",
+      "size": 4150
+    },
+    {
+      "bundleName": "honor_word/honor_word_23_02_04",
+      "path": "bundles/honor_word/honor_word_23_02_04",
+      "sha256": "12ec74bdcc9ffd6f1c31b960755c4c12e01b6b76b4507bb38ddba8c7378662fb",
+      "size": 4239
+    },
+    {
+      "bundleName": "honor_word/honor_word_24_01_01",
+      "path": "bundles/honor_word/honor_word_24_01_01",
+      "sha256": "73fb6cfd52ad7e4e8bf89177fb97b7bc815543a14f1aeed9fa49d02020521060",
+      "size": 3903
+    },
+    {
+      "bundleName": "honor_word/honor_word_24_01_02",
+      "path": "bundles/honor_word/honor_word_24_01_02",
+      "sha256": "6f7b74131c033c2299346da2b69d2a4b41f1fb0e972297c303083c231ff016e3",
+      "size": 4080
+    },
+    {
+      "bundleName": "honor_word/honor_word_24_01_03",
+      "path": "bundles/honor_word/honor_word_24_01_03",
+      "sha256": "7a26b1b4a53beae20ad5d045c16e1d92eb71efa5d109b4a1ba0720bbdea5e1c1",
+      "size": 4499
+    },
+    {
+      "bundleName": "honor_word/honor_word_24_01_04",
+      "path": "bundles/honor_word/honor_word_24_01_04",
+      "sha256": "9a4e4df08f0d011b7aa93667ba334051963212368ab82d54c58bec0bfc1b325e",
+      "size": 4652
+    },
+    {
+      "bundleName": "honor_word/honor_word_24_02_01",
+      "path": "bundles/honor_word/honor_word_24_02_01",
+      "sha256": "6cf39b3fa26b82c4e6caab32eedccf4b256c63cf19d6f327c375f3e4df4c4fe1",
+      "size": 3632
+    },
+    {
+      "bundleName": "honor_word/honor_word_24_02_02",
+      "path": "bundles/honor_word/honor_word_24_02_02",
+      "sha256": "132fcdcbf98fe39bda177f404e7180918de784ec2c2da8f296a54fdd49697745",
+      "size": 3919
+    },
+    {
+      "bundleName": "honor_word/honor_word_24_02_03",
+      "path": "bundles/honor_word/honor_word_24_02_03",
+      "sha256": "c5bbc29e3e1012112ba66f8fcbced65f509fc5091d713452d5ae32fee677974a",
+      "size": 4232
+    },
+    {
+      "bundleName": "honor_word/honor_word_24_02_04",
+      "path": "bundles/honor_word/honor_word_24_02_04",
+      "sha256": "4949ea56653f6d159a29333492a5972bc59744da209d78f778b1b4b1e6f4b1a2",
+      "size": 4386
+    },
+    {
+      "bundleName": "honor_word/honor_word_25_01_01",
+      "path": "bundles/honor_word/honor_word_25_01_01",
+      "sha256": "9fefbe0d2413033e3a77718de0deab18391a0b7579c8490e8232897c78aff7d0",
+      "size": 4135
+    },
+    {
+      "bundleName": "honor_word/honor_word_25_01_02",
+      "path": "bundles/honor_word/honor_word_25_01_02",
+      "sha256": "17449301f1c98384b794a71f02defbce1ba8a503a3ba88feb58dceaf64d840af",
+      "size": 4337
+    },
+    {
+      "bundleName": "honor_word/honor_word_25_01_03",
+      "path": "bundles/honor_word/honor_word_25_01_03",
+      "sha256": "98cd172dfeac0163dc02a4ce48a1af002ed0455f77a2682300b2a65a7eac5d9d",
+      "size": 4771
+    },
+    {
+      "bundleName": "honor_word/honor_word_25_01_04",
+      "path": "bundles/honor_word/honor_word_25_01_04",
+      "sha256": "7eb7dcedb4e3a0c397227194daa0af76100163aa55ce1a34ecb8823a048f1616",
+      "size": 4878
+    },
+    {
+      "bundleName": "honor_word/honor_word_25_02_01",
+      "path": "bundles/honor_word/honor_word_25_02_01",
+      "sha256": "a0012466a61437256cfe6a9fe7fa0726c66121cd9a0aef04b45706dbbe8eb2bc",
+      "size": 4141
+    },
+    {
+      "bundleName": "honor_word/honor_word_25_02_02",
+      "path": "bundles/honor_word/honor_word_25_02_02",
+      "sha256": "1a6ae1b4342e96e1af099d5d1fd39b65e8eef6cdb7ec3ed08f757918763970d5",
+      "size": 4327
+    },
+    {
+      "bundleName": "honor_word/honor_word_25_02_03",
+      "path": "bundles/honor_word/honor_word_25_02_03",
+      "sha256": "fac089b7d744fe766654d0b6513708094b04b760698ca721a668e30f971038d7",
+      "size": 4742
+    },
+    {
+      "bundleName": "honor_word/honor_word_25_02_04",
+      "path": "bundles/honor_word/honor_word_25_02_04",
+      "sha256": "88bcbc1d1a6381ae5f05b4c48a6af2339de3ce7e9cbfc81ac42149e53c1212cd",
+      "size": 4820
+    },
+    {
+      "bundleName": "honor_word/honor_word_26_01_01",
+      "path": "bundles/honor_word/honor_word_26_01_01",
+      "sha256": "8301cffa2b9f44ce8ff7b9d10e2fde2b57d98f3a59cab884f04aad78838a22a7",
+      "size": 4221
+    },
+    {
+      "bundleName": "honor_word/honor_word_26_01_02",
+      "path": "bundles/honor_word/honor_word_26_01_02",
+      "sha256": "f7a7b610c273447cfaac4a8b72948e0bd44d620d1ad62d9f1852f2b085074f5c",
+      "size": 4400
+    },
+    {
+      "bundleName": "honor_word/honor_word_26_01_03",
+      "path": "bundles/honor_word/honor_word_26_01_03",
+      "sha256": "7f4ac9ec5a4cf63319e6a4572caefebebd557947780e43fe287f781a31a99d30",
+      "size": 4808
+    },
+    {
+      "bundleName": "honor_word/honor_word_26_01_04",
+      "path": "bundles/honor_word/honor_word_26_01_04",
+      "sha256": "4a670eec72c358f08810a05080c96798ac4b5f0ae10dd2758c231788ad200f7b",
+      "size": 4943
+    },
+    {
+      "bundleName": "honor_word/honor_word_26_02_01",
+      "path": "bundles/honor_word/honor_word_26_02_01",
+      "sha256": "86e136a6a97417298badb1f3b97f91a46a810896481fc4cafb10a9487c41e9a6",
+      "size": 4177
+    },
+    {
+      "bundleName": "honor_word/honor_word_26_02_02",
+      "path": "bundles/honor_word/honor_word_26_02_02",
+      "sha256": "73840ca1629cf8a90ba9408f4be425399d11da9c3d9c81a291f19a3c844be50c",
+      "size": 4311
+    },
+    {
+      "bundleName": "honor_word/honor_word_26_02_03",
+      "path": "bundles/honor_word/honor_word_26_02_03",
+      "sha256": "01f487911a56e73c3bf67ad76f857c047b6dc6b30783d395d8205bba67a56166",
+      "size": 4757
+    },
+    {
+      "bundleName": "honor_word/honor_word_26_02_04",
+      "path": "bundles/honor_word/honor_word_26_02_04",
+      "sha256": "461a84790a98e3cc443b3cd9b408a01a267a985a327a790e0e5d5347c5fd076d",
+      "size": 4889
+    }
+  ],
+  "bundleBytes": 870903
 }
